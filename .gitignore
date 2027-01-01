@@ -1,0 +1,12 @@
+# Only what is needed to build the ROM, and the ROM itself.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE.md
+!/BUILD.md
+!/screenshot.png
+!/Pad Tester.bin
+!/src/
+!/tools/
+__pycache__/
+*.pyc
